@@ -1,6 +1,6 @@
 # Welcome to the KevsPermissions wiki for the upcoming version **1.8**!  
   
-#### What is actually KevsPermissions?  
+#### What actually is KevsPermissions?  
 KevsPermissions is an lightweight permissions management Plugin for Spigot.  
 It's developed and maintained by Kev575 (me), free to use and open source.  
   
